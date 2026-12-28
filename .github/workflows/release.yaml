@@ -64,4 +64,5 @@ jobs:
           sbom: false
 
       - name: Print OCI digest
-        run: echo "Published digest: ${{ steps.push.outputs.digest }}"
+        run: |
+          echo "Published digest: ${{ steps.push.outputs.digest }}"
